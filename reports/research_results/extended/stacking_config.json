@@ -1,0 +1,59 @@
+{
+    "base_models": [
+        "GLM",
+        "Random Forest",
+        "XGBoost",
+        "EBM"
+    ],
+    "score_columns": [
+        "glm_score",
+        "random_forest_score",
+        "xgboost_score",
+        "ebm_score"
+    ],
+    "base_parameters": {
+        "Random Forest": {
+            "n_estimators": 300,
+            "max_depth": null
+        },
+        "XGBoost": {
+            "n_estimators": 400,
+            "max_depth": 6
+        },
+        "EBM": {
+            "interactions": 10,
+            "max_rounds": 500
+        },
+        "GLM": {
+            "C": 1.0,
+            "class_weight": "balanced"
+        }
+    },
+    "folds": [
+        [
+            "2010-07-01",
+            "2010-08-01"
+        ],
+        [
+            "2010-08-01",
+            "2010-09-01"
+        ],
+        [
+            "2010-09-01",
+            "2010-11-01"
+        ]
+    ],
+    "random_seed": 42,
+    "meta_parameters": {
+        "C": 1.0,
+        "class_weight": null
+    },
+    "oof_rows": 82290,
+    "oof_positives": 526,
+    "base_model_paths": {
+        "GLM": "outputs\\eval\\controlled\\glm\\glm.pkl",
+        "Random Forest": "outputs\\eval\\controlled\\models\\random_forest.pkl",
+        "XGBoost": "outputs\\eval\\controlled\\models\\xgboost.pkl",
+        "EBM": "outputs\\eval\\controlled\\models\\ebm.pkl"
+    }
+}

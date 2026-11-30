@@ -1,0 +1,2 @@
+model,test_rows,test_positives,test_insiders,pr_auc,random_baseline,precision_at_10,recall_at_10,insiders_at_10,precision_at_50,recall_at_50,insiders_at_50,precision_at_100,recall_at_100,insiders_at_100
+Stacking Meta-Learner,121270,401,29,0.8404072245324412,0.0033066710645666695,0.19047619047619047,0.9376558603491272,29,0.041031036296685953,0.972568578553616,29,0.024376799167023948,0.9925187032418953,29

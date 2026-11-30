@@ -184,7 +184,7 @@ def render_overview():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.info(
@@ -264,7 +264,7 @@ def render_user_behaviour():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Model Score History")
@@ -279,7 +279,7 @@ def render_user_behaviour():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     score_warning()
@@ -288,7 +288,7 @@ def render_user_behaviour():
 
     st.dataframe(
         history,
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -361,7 +361,7 @@ def render_threat_detection():
 
     st.dataframe(
         display,
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -376,7 +376,7 @@ def render_threat_detection():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.download_button(
@@ -532,14 +532,14 @@ def render_explainable_ai():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Complete Explanation")
 
     st.dataframe(
         contributions,
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -553,7 +553,7 @@ def render_explainable_ai():
 
         st.dataframe(
             interactions,
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -627,7 +627,7 @@ def render_global_evaluation():
             "Precision": "{:.2%}",
             "Recall": "{:.2%}"
         }),
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -648,7 +648,7 @@ def render_global_evaluation():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Recall Across Alert Budgets")
@@ -688,7 +688,7 @@ def render_global_evaluation():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Validation vs Test Performance")
@@ -722,7 +722,7 @@ def render_global_evaluation():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.download_button(

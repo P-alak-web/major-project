@@ -1,3 +1,4 @@
+
 import sys
 from pathlib import Path
 
@@ -29,6 +30,10 @@ from dashboard.evaluation_pages import (
     render_ground_truth_validation,
     render_attack_scenarios,
     render_model_reliability,
+)
+
+from dashboard.ensemble_pages import (
+    render_ensemble_analysis
 )
 
 
@@ -70,7 +75,10 @@ pages = {
         render_attack_scenarios,
 
     "Model Reliability & Explainability":
-        render_model_reliability
+        render_model_reliability,
+
+    "GLM & Ensemble Analysis":
+        render_ensemble_analysis
 }
 
 page = st.sidebar.radio(
@@ -82,10 +90,16 @@ st.sidebar.markdown("---")
 
 st.sidebar.caption("Dataset: CERT r4.2")
 
-st.sidebar.caption("Primary Model: EBM")
+st.sidebar.caption(
+    "Primary Explainable Model: EBM"
+)
 
 st.sidebar.caption(
-    "Comparative Model: XGBoost"
+    "Highest AP in Seven-Model Comparison: Stacking"
+)
+
+st.sidebar.caption(
+    "Evaluated Models: 7"
 )
 
 st.sidebar.caption(

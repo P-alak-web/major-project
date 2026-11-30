@@ -1,0 +1,9 @@
+model,parameters,validation_pr_auc
+GLM,"{""C"": 0.01, ""class_weight"": null}",0.0470725707649424
+GLM,"{""C"": 0.01, ""class_weight"": ""balanced""}",0.05301716015714912
+GLM,"{""C"": 0.1, ""class_weight"": null}",0.0475745412604267
+GLM,"{""C"": 0.1, ""class_weight"": ""balanced""}",0.054962752830081646
+GLM,"{""C"": 1.0, ""class_weight"": null}",0.046274623188085534
+GLM,"{""C"": 1.0, ""class_weight"": ""balanced""}",0.05506931513159801
+GLM,"{""C"": 10.0, ""class_weight"": null}",0.046218426208141476
+GLM,"{""C"": 10.0, ""class_weight"": ""balanced""}",0.05505988757815157

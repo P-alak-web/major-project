@@ -1,0 +1,8 @@
+{
+    "model": "GLM",
+    "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced"
+    },
+    "validation_pr_auc": 0.05506931513159801
+}

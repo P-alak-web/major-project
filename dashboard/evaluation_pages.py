@@ -124,7 +124,7 @@ def render_ground_truth_validation():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     c1, c2, c3, c4 = st.columns(4)
@@ -163,7 +163,7 @@ def render_ground_truth_validation():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     # Record-level validation
@@ -215,7 +215,7 @@ def render_ground_truth_validation():
 
         st.dataframe(
             detected[columns],
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -234,7 +234,7 @@ def render_ground_truth_validation():
 
         st.dataframe(
             missed[columns],
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -253,7 +253,7 @@ def render_ground_truth_validation():
 
         st.dataframe(
             false_alerts[columns],
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -332,7 +332,7 @@ def render_attack_scenarios():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     # Scenario recall
@@ -360,7 +360,7 @@ def render_attack_scenarios():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     # Detailed results
@@ -393,7 +393,7 @@ def render_attack_scenarios():
         display.style.format({
             "Recall": "{:.2%}"
         }),
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -426,7 +426,7 @@ def render_attack_scenarios():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.caption(
@@ -509,7 +509,7 @@ def render_model_reliability():
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
         recall = generalization[
@@ -548,7 +548,7 @@ def render_model_reliability():
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
         st.dataframe(
@@ -561,7 +561,7 @@ def render_model_reliability():
                 "mean_recall_at_10": "{:.2%}",
                 "std_recall_at_10": "{:.4f}"
             }),
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -648,7 +648,7 @@ def render_model_reliability():
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
         st.dataframe(
@@ -656,7 +656,7 @@ def render_model_reliability():
                 column: "{:.2%}"
                 for column in alignment_columns
             }),
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -767,7 +767,7 @@ def render_model_reliability():
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
         st.dataframe(
@@ -778,7 +778,7 @@ def render_model_reliability():
                 "mean_direction_agreement": "{:.2%}",
                 "mean_score_change": "{:.4f}"
             }),
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
